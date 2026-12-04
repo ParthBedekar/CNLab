@@ -81,7 +81,7 @@ public class Sender {
             String dividend = sb.substring(start, end);
             String rem = XOR(dividend, poly);
 
-            sb.replace(start, end, rem);
+            sb.replace(start, start + poly.length(), rem);
         }
 
         return sb.substring(sb.length() - pad);
@@ -127,10 +127,14 @@ public class Sender {
 
             String rem = longDiv(data, poly);
             String codeword = data + rem;
-            StringBuilder e=new StringBuilder(codeword);
-            e.setCharAt(1,'0');
-            String error=e.toString();
-            out.write((codeword + "\n").getBytes(StandardCharsets.UTF_8));
+
+            // Introduce a single-bit error for testing
+            StringBuilder e = new StringBuilder(codeword);
+            e.setCharAt(1, e.charAt(1) == '0' ? '1' : '0');
+
+            String error = e.toString();
+
+            out.write((error + "\n").getBytes(StandardCharsets.UTF_8));
             out.flush();
 
             String rec = sender.receive();
