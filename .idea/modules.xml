@@ -3,9 +3,12 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/CRC/CRC.iml" filepath="$PROJECT_DIR$/CRC/CRC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GoBackNARQ/GoBackNARQ.iml" filepath="$PROJECT_DIR$/GoBackNARQ/GoBackNARQ.iml" />
       <module fileurl="file://$PROJECT_DIR$/HammingCode/HammingCode.iml" filepath="$PROJECT_DIR$/HammingCode/HammingCode.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/Labs.iml" filepath="$PROJECT_DIR$/.idea/Labs.iml" />
       <module fileurl="file://$PROJECT_DIR$/LineEncoding/LineEncoding.iml" filepath="$PROJECT_DIR$/LineEncoding/LineEncoding.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Selective Repeat/Selective Repeat.iml" filepath="$PROJECT_DIR$/Selective Repeat/Selective Repeat.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StopAndWait/StopAndWait.iml" filepath="$PROJECT_DIR$/StopAndWait/StopAndWait.iml" />
     </modules>
   </component>
 </project>
