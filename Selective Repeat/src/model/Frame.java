@@ -7,10 +7,10 @@ public class Frame {
         this.sequenceNumber=sequenceNumber;
         this.data=data;
     }
-    public static Frame toFrame(String s){
-        int sq=(int)(s.charAt(1)-'0');
-        char data=s.charAt(3);
-        return new Frame(sq,data);
+    public static Frame toFrame(String s) {
+        int sq = Integer.parseInt(s.substring(1, s.indexOf(',')));
+        char data = s.charAt(s.indexOf(',') + 1);
+        return new Frame(sq, data);
     }
     @Override
     public String toString(){

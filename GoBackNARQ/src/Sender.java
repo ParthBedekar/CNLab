@@ -32,7 +32,7 @@ public class Sender {
 
     private void sendFrame(String data, int idx, int M) throws IOException {
         Frame f = new Frame(idx % M, data.charAt(idx));
-        out.write((f.toString() + "\n").getBytes(StandardCharsets.UTF_8));
+        out.write((f.toString()).getBytes(StandardCharsets.UTF_8));
         out.flush();
     }
 

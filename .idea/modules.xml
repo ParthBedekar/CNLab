@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/CRC/CRC.iml" filepath="$PROJECT_DIR$/CRC/CRC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FileTransfer/FileTransfer.iml" filepath="$PROJECT_DIR$/FileTransfer/FileTransfer.iml" />
       <module fileurl="file://$PROJECT_DIR$/GoBackNARQ/GoBackNARQ.iml" filepath="$PROJECT_DIR$/GoBackNARQ/GoBackNARQ.iml" />
       <module fileurl="file://$PROJECT_DIR$/HammingCode/HammingCode.iml" filepath="$PROJECT_DIR$/HammingCode/HammingCode.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/Labs.iml" filepath="$PROJECT_DIR$/.idea/Labs.iml" />
